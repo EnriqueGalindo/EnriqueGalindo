@@ -11,4 +11,4 @@ Data Architect at Pacers Sports & Entertainment, in Indianapolis.
 - **Local models.** Getting capable language models to run on hardware people already own.
 - **Owning your data.** Self-hosting, and tools that keep your data on your own machine.
 
-Writing at [enriquegalindo.blog](https://meaty.blog)
+Writing at [meaty.blog](https://meaty.blog)
